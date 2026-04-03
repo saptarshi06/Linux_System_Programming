@@ -1,0 +1,22 @@
+
+==================================================
+   INTEGRATION RAIN TESTS
+==================================================
+
+PASS: IT_RAIN_01 (duplicate register rejected)
+PASS: IT_RAIN_02 (deploy before register)
+PASS: IT_RAIN_03 (retract without policy)
+PASS: IT_RAIN_04 (toId unknown rejected)
+PASS: IT_RAIN_05 (fromId unknown rejected)
+PASS: IT_RAIN_06 (malformed missing parameter)
+PASS: IT_RAIN_07 (extra spaces parsed)
+PASS: IT_RAIN_08 (second deploy rejected)
+PASS: IT_RAIN_09 (granular missing list)
+
+==================================================
+TEST SUMMARY
+==================================================
+Passed: 9 / 9
+Failed: 0 / 9
+==================================================
+

@@ -1,0 +1,169 @@
+==3639030== Memcheck, a memory error detector
+==3639030== Copyright (C) 2002-2024, and GNU GPL'd, by Julian Seward et al.
+==3639030== Using Valgrind-3.26.0 and LibVEX; rerun with -h for copyright info
+==3639030== Command: ./bin/controller_app
+==3639030== Parent PID: 3638968
+==3639030== 
+==3639030== 
+==3639030== Process terminating with default action of signal 2 (SIGINT)
+==3639030==    at 0x4BFEE5A: epoll_wait (epoll_wait.c:30)
+==3639030==    by 0x400FC22: ConcurrentServer::runEventLoop() (ConcurrentServer.cpp:182)
+==3639030==    by 0x40128BB: main (main_controller.cpp:17)
+==3639030== 
+==3639030== HEAP SUMMARY:
+==3639030==     in use at exit: 74,597 bytes in 20 blocks
+==3639030==   total heap usage: 96 allocs, 76 frees, 210,411 bytes allocated
+==3639030== 
+==3639030== 15 bytes in 1 blocks are still reachable in loss record 1 of 14
+==3639030==    at 0x486580F: malloc (vg_replace_malloc.c:447)
+==3639030==    by 0x4B8158E: strdup (strdup.c:42)
+==3639030==    by 0x4BB3C10: tzset_internal (tzset.c:402)
+==3639030==    by 0x4BB45A6: __tz_convert (tzset.c:577)
+==3639030==    by 0x401211D: DiagnosticLogger::logToFile(LogLevel, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&) (DiagnosticLogger.cpp:36)
+==3639030==    by 0x400F6CE: ConcurrentServer::closeClient(int) (ConcurrentServer.cpp:108)
+==3639030==    by 0x400FD19: ConcurrentServer::runEventLoop() (ConcurrentServer.cpp:197)
+==3639030==    by 0x40128BB: main (main_controller.cpp:17)
+==3639030== 
+==3639030== 17 bytes in 1 blocks are still reachable in loss record 2 of 14
+==3639030==    at 0x4865F95: operator new(unsigned long) (vg_replace_malloc.c:488)
+==3639030==    by 0x4007F5D: void std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::_M_construct<char const*>(char const*, char const*, std::forward_iterator_tag) (basic_string.tcc:219)
+==3639030==    by 0x4007CE2: std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::basic_string<std::allocator<char> >(char const*, std::allocator<char> const&) (basic_string.h:539)
+==3639030==    by 0x4012807: main (main_controller.cpp:7)
+==3639030== 
+==3639030== 17 bytes in 1 blocks are still reachable in loss record 3 of 14
+==3639030==    at 0x4865F95: operator new(unsigned long) (vg_replace_malloc.c:488)
+==3639030==    by 0x49DC109: void std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::_M_construct<char*>(char*, char*, std::forward_iterator_tag) (in /usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.30)
+==3639030==    by 0x400B08D: CentralRegistry::CentralRegistry(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&) (CentralRegistry.cpp:47)
+==3639030==    by 0x4005C35: CentralController::CentralController(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&) (CentralController.cpp:12)
+==3639030==    by 0x400EFD6: ConcurrentServer::ConcurrentServer(int, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&) (ConcurrentServer.cpp:22)
+==3639030==    by 0x4012876: main (main_controller.cpp:10)
+==3639030== 
+==3639030== 20 bytes in 1 blocks are still reachable in loss record 4 of 14
+==3639030==    at 0x4865F95: operator new(unsigned long) (vg_replace_malloc.c:488)
+==3639030==    by 0x4007F5D: void std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::_M_construct<char const*>(char const*, char const*, std::forward_iterator_tag) (basic_string.tcc:219)
+==3639030==    by 0x4007CE2: std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::basic_string<std::allocator<char> >(char const*, std::allocator<char> const&) (basic_string.h:539)
+==3639030==    by 0x4012845: main (main_controller.cpp:8)
+==3639030== 
+==3639030== 20 bytes in 1 blocks are still reachable in loss record 5 of 14
+==3639030==    at 0x4865F95: operator new(unsigned long) (vg_replace_malloc.c:488)
+==3639030==    by 0x49DC109: void std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::_M_construct<char*>(char*, char*, std::forward_iterator_tag) (in /usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.30)
+==3639030==    by 0x400B0A4: CentralRegistry::CentralRegistry(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&) (CentralRegistry.cpp:47)
+==3639030==    by 0x4005C35: CentralController::CentralController(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&) (CentralController.cpp:12)
+==3639030==    by 0x400EFD6: ConcurrentServer::ConcurrentServer(int, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&) (ConcurrentServer.cpp:22)
+==3639030==    by 0x4012876: main (main_controller.cpp:10)
+==3639030== 
+==3639030== 20 bytes in 1 blocks are still reachable in loss record 6 of 14
+==3639030==    at 0x486580F: malloc (vg_replace_malloc.c:447)
+==3639030==    by 0x4BB3917: __tzstring_len (tzset.c:98)
+==3639030==    by 0x4BB3917: __tzstring (tzset.c:121)
+==3639030==    by 0x4BB5264: __tzfile_read (tzfile.c:408)
+==3639030==    by 0x4BB3C23: tzset_internal (tzset.c:405)
+==3639030==    by 0x4BB45A6: __tz_convert (tzset.c:577)
+==3639030==    by 0x401211D: DiagnosticLogger::logToFile(LogLevel, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&) (DiagnosticLogger.cpp:36)
+==3639030==    by 0x4005DCE: CentralController::initialize() (CentralController.cpp:29)
+==3639030==    by 0x400F501: ConcurrentServer::start() (ConcurrentServer.cpp:89)
+==3639030==    by 0x4012885: main (main_controller.cpp:12)
+==3639030== 
+==3639030== 56 bytes in 1 blocks are still reachable in loss record 7 of 14
+==3639030==    at 0x4865F95: operator new(unsigned long) (vg_replace_malloc.c:488)
+==3639030==    by 0x400CE8E: std::_MakeUniq<GranularPolicy>::__single_object std::make_unique<GranularPolicy, std::set<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::less<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > >, std::allocator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > >&>(std::set<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::less<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > >, std::allocator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > >&) (unique_ptr.h:962)
+==3639030==    by 0x400B6AF: CentralRegistry::loadPoliciesDB() (CentralRegistry.cpp:109)
+==3639030==    by 0x4005CAE: CentralController::initialize() (CentralController.cpp:18)
+==3639030==    by 0x400F501: ConcurrentServer::start() (ConcurrentServer.cpp:89)
+==3639030==    by 0x4012885: main (main_controller.cpp:12)
+==3639030== 
+==3639030== 64 bytes in 1 blocks are still reachable in loss record 8 of 14
+==3639030==    at 0x4865F95: operator new(unsigned long) (vg_replace_malloc.c:488)
+==3639030==    by 0x400AC19: __gnu_cxx::new_allocator<std::_Rb_tree_node<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > >::allocate(unsigned long, void const*) (new_allocator.h:127)
+==3639030==    by 0x400AB5F: std::allocator_traits<std::allocator<std::_Rb_tree_node<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > > >::allocate(std::allocator<std::_Rb_tree_node<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > >&, unsigned long) (alloc_traits.h:464)
+==3639030==    by 0x400AA74: std::_Rb_tree<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::_Identity<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > >, std::less<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > >, std::allocator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > >::_M_get_node() (stl_tree.h:561)
+==3639030==    by 0x400A995: std::_Rb_tree_node<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > >* std::_Rb_tree<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::_Identity<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > >, std::less<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > >, std::allocator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > >::_M_create_node<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&>(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&) (stl_tree.h:611)
+==3639030==    by 0x400A808: std::_Rb_tree_node<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > >* std::_Rb_tree<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::_Identity<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > >, std::less<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > >, std::allocator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > >::_Alloc_node::operator()<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&>(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&) const (stl_tree.h:529)
+==3639030==    by 0x400A609: std::_Rb_tree_node<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > >* std::_Rb_tree<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::_Identity<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > >, std::less<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > >, std::allocator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > >::_M_clone_node<false, std::_Rb_tree<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::_Identity<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > >, std::less<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > >, std::allocator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > >::_Alloc_node>(std::_Rb_tree_node<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > >*, std::_Rb_tree<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::_Identity<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > >, std::less<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > >, std::allocator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > >::_Alloc_node&) (stl_tree.h:645)
+==3639030==    by 0x400A21F: std::_Rb_tree_node<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > >* std::_Rb_tree<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::_Identity<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > >, std::less<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > >, std::allocator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > >::_M_copy<false, std::_Rb_tree<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::_Identity<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > >, std::less<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > >, std::allocator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > >::_Alloc_node>(std::_Rb_tree_node<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > >*, std::_Rb_tree_node_base*, std::_Rb_tree<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::_Identity<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > >, std::less<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > >, std::allocator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > >::_Alloc_node&) (stl_tree.h:1849)
+==3639030==    by 0x4009E74: std::_Rb_tree_node<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > >* std::_Rb_tree<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::_Identity<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > >, std::less<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > >, std::allocator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > >::_M_copy<false, std::_Rb_tree<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::_Identity<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > >, std::less<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > >, std::allocator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > >::_Alloc_node>(std::_Rb_tree<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::_Identity<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > >, std::less<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > >, std::allocator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > > const&, std::_Rb_tree<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::_Identity<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > >, std::less<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > >, std::allocator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > >::_Alloc_node&) (stl_tree.h:890)
+==3639030==    by 0x400988C: std::_Rb_tree<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::_Identity<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > >, std::less<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > >, std::allocator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > >::_M_copy(std::_Rb_tree<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::_Identity<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > >, std::less<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > >, std::allocator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > > const&) (stl_tree.h:901)
+==3639030==    by 0x4009320: std::_Rb_tree<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::_Identity<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > >, std::less<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > >, std::allocator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > >::_Rb_tree(std::_Rb_tree<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::_Identity<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > >, std::less<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > >, std::allocator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > > const&) (stl_tree.h:939)
+==3639030==    by 0x4009156: std::set<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::less<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > >, std::allocator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > >::set(std::set<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::less<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > >, std::allocator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > > const&) (stl_set.h:223)
+==3639030== 
+==3639030== 82 bytes in 4 blocks are still reachable in loss record 9 of 14
+==3639030==    at 0x486580F: malloc (vg_replace_malloc.c:447)
+==3639030==    by 0x4BB38BD: __tzstring_len (tzset.c:98)
+==3639030==    by 0x4BB38BD: __tzstring (tzset.c:121)
+==3639030==    by 0x4BB5264: __tzfile_read (tzfile.c:408)
+==3639030==    by 0x4BB3C23: tzset_internal (tzset.c:405)
+==3639030==    by 0x4BB45A6: __tz_convert (tzset.c:577)
+==3639030==    by 0x401211D: DiagnosticLogger::logToFile(LogLevel, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&) (DiagnosticLogger.cpp:36)
+==3639030==    by 0x4005DCE: CentralController::initialize() (CentralController.cpp:29)
+==3639030==    by 0x400F501: ConcurrentServer::start() (ConcurrentServer.cpp:89)
+==3639030==    by 0x4012885: main (main_controller.cpp:12)
+==3639030== 
+==3639030== 104 bytes in 1 blocks are still reachable in loss record 10 of 14
+==3639030==    at 0x4865F95: operator new(unsigned long) (vg_replace_malloc.c:488)
+==3639030==    by 0x4011D69: __gnu_cxx::new_allocator<std::__detail::_Hash_node_base*>::allocate(unsigned long, void const*) (new_allocator.h:127)
+==3639030==    by 0x4011C98: std::allocator_traits<std::allocator<std::__detail::_Hash_node_base*> >::allocate(std::allocator<std::__detail::_Hash_node_base*>&, unsigned long) (alloc_traits.h:464)
+==3639030==    by 0x4011B64: std::__detail::_Hashtable_alloc<std::allocator<std::__detail::_Hash_node<std::pair<int const, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > >, false> > >::_M_allocate_buckets(unsigned long) (hashtable_policy.h:1927)
+==3639030==    by 0x4011A2C: std::_Hashtable<int, std::pair<int const, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > >, std::allocator<std::pair<int const, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > >, std::__detail::_Select1st, std::equal_to<int>, std::hash<int>, std::__detail::_Mod_range_hashing, std::__detail::_Default_ranged_hash, std::__detail::_Prime_rehash_policy, std::__detail::_Hashtable_traits<false, false, true> >::_M_allocate_buckets(unsigned long) (hashtable.h:440)
+==3639030==    by 0x401148A: std::_Hashtable<int, std::pair<int const, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > >, std::allocator<std::pair<int const, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > >, std::__detail::_Select1st, std::equal_to<int>, std::hash<int>, std::__detail::_Mod_range_hashing, std::__detail::_Default_ranged_hash, std::__detail::_Prime_rehash_policy, std::__detail::_Hashtable_traits<false, false, true> >::_M_rehash_aux(unsigned long, std::integral_constant<bool, true>) (hashtable.h:2382)
+==3639030==    by 0x4010F09: std::_Hashtable<int, std::pair<int const, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > >, std::allocator<std::pair<int const, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > >, std::__detail::_Select1st, std::equal_to<int>, std::hash<int>, std::__detail::_Mod_range_hashing, std::__detail::_Default_ranged_hash, std::__detail::_Prime_rehash_policy, std::__detail::_Hashtable_traits<false, false, true> >::_M_rehash(unsigned long, unsigned long const&) (hashtable.h:2361)
+==3639030==    by 0x4010889: std::_Hashtable<int, std::pair<int const, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > >, std::allocator<std::pair<int const, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > >, std::__detail::_Select1st, std::equal_to<int>, std::hash<int>, std::__detail::_Mod_range_hashing, std::__detail::_Default_ranged_hash, std::__detail::_Prime_rehash_policy, std::__detail::_Hashtable_traits<false, false, true> >::_M_insert_unique_node(unsigned long, unsigned long, std::__detail::_Hash_node<std::pair<int const, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > >, false>*, unsigned long) (hashtable.h:2021)
+==3639030==    by 0x40104C4: std::__detail::_Map_base<int, std::pair<int const, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > >, std::allocator<std::pair<int const, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > >, std::__detail::_Select1st, std::equal_to<int>, std::hash<int>, std::__detail::_Mod_range_hashing, std::__detail::_Default_ranged_hash, std::__detail::_Prime_rehash_policy, std::__detail::_Hashtable_traits<false, false, true>, true>::operator[](int const&) (hashtable_policy.h:714)
+==3639030==    by 0x4010356: std::unordered_map<int, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::hash<int>, std::equal_to<int>, std::allocator<std::pair<int const, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > > >::operator[](int const&) (unordered_map.h:980)
+==3639030==    by 0x400F864: ConcurrentServer::acceptNewClient() (ConcurrentServer.cpp:136)
+==3639030==    by 0x400FCD3: ConcurrentServer::runEventLoop() (ConcurrentServer.cpp:192)
+==3639030== 
+==3639030== 134 bytes in 1 blocks are still reachable in loss record 11 of 14
+==3639030==    at 0x486580F: malloc (vg_replace_malloc.c:447)
+==3639030==    by 0x4BB4AC2: __tzfile_read (tzfile.c:275)
+==3639030==    by 0x4BB3C23: tzset_internal (tzset.c:405)
+==3639030==    by 0x4BB45A6: __tz_convert (tzset.c:577)
+==3639030==    by 0x401211D: DiagnosticLogger::logToFile(LogLevel, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&) (DiagnosticLogger.cpp:36)
+==3639030==    by 0x4005DCE: CentralController::initialize() (CentralController.cpp:29)
+==3639030==    by 0x400F501: ConcurrentServer::start() (ConcurrentServer.cpp:89)
+==3639030==    by 0x4012885: main (main_controller.cpp:12)
+==3639030== 
+==3639030== 320 bytes in 4 blocks are still reachable in loss record 12 of 14
+==3639030==    at 0x4865F95: operator new(unsigned long) (vg_replace_malloc.c:488)
+==3639030==    by 0x400ED13: __gnu_cxx::new_allocator<std::_Rb_tree_node<std::pair<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const, NodeState> > >::allocate(unsigned long, void const*) (new_allocator.h:127)
+==3639030==    by 0x400EBB7: std::allocator_traits<std::allocator<std::_Rb_tree_node<std::pair<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const, NodeState> > > >::allocate(std::allocator<std::_Rb_tree_node<std::pair<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const, NodeState> > >&, unsigned long) (alloc_traits.h:464)
+==3639030==    by 0x400E732: std::_Rb_tree<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::pair<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const, NodeState>, std::_Select1st<std::pair<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const, NodeState> >, std::less<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > >, std::allocator<std::pair<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const, NodeState> > >::_M_get_node() (stl_tree.h:561)
+==3639030==    by 0x400DEC0: std::_Rb_tree_node<std::pair<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const, NodeState> >* std::_Rb_tree<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::pair<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const, NodeState>, std::_Select1st<std::pair<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const, NodeState> >, std::less<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > >, std::allocator<std::pair<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const, NodeState> > >::_M_create_node<std::piecewise_construct_t const&, std::tuple<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&>, std::tuple<> >(std::piecewise_construct_t const&, std::tuple<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&>&&, std::tuple<>&&) (stl_tree.h:611)
+==3639030==    by 0x400D5AE: std::_Rb_tree_iterator<std::pair<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const, NodeState> > std::_Rb_tree<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::pair<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const, NodeState>, std::_Select1st<std::pair<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const, NodeState> >, std::less<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > >, std::allocator<std::pair<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const, NodeState> > >::_M_emplace_hint_unique<std::piecewise_construct_t const&, std::tuple<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&>, std::tuple<> >(std::_Rb_tree_const_iterator<std::pair<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const, NodeState> >, std::piecewise_construct_t const&, std::tuple<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&>&&, std::tuple<>&&) (stl_tree.h:2431)
+==3639030==    by 0x400CD4D: std::map<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, NodeState, std::less<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > >, std::allocator<std::pair<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const, NodeState> > >::operator[](std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&) (stl_map.h:501)
+==3639030==    by 0x400B27F: CentralRegistry::loadNodesDB() (CentralRegistry.cpp:67)
+==3639030==    by 0x4005C9F: CentralController::initialize() (CentralController.cpp:17)
+==3639030==    by 0x400F501: ConcurrentServer::start() (ConcurrentServer.cpp:89)
+==3639030==    by 0x4012885: main (main_controller.cpp:12)
+==3639030== 
+==3639030== 1,024 bytes in 1 blocks are still reachable in loss record 13 of 14
+==3639030==    at 0x486580F: malloc (vg_replace_malloc.c:447)
+==3639030==    by 0x4B57BA3: _IO_file_doallocate (filedoalloc.c:101)
+==3639030==    by 0x4B66CDF: _IO_doallocbuf (genops.c:347)
+==3639030==    by 0x4B65F5F: _IO_file_overflow@@GLIBC_2.2.5 (fileops.c:744)
+==3639030==    by 0x4B646D4: _IO_new_file_xsputn (fileops.c:1243)
+==3639030==    by 0x4B646D4: _IO_file_xsputn@@GLIBC_2.2.5 (fileops.c:1196)
+==3639030==    by 0x4B58FD6: fwrite (iofwrite.c:39)
+==3639030==    by 0x49C9B64: std::basic_ostream<char, std::char_traits<char> >& std::__ostream_insert<char, std::char_traits<char> >(std::basic_ostream<char, std::char_traits<char> >&, char const*, long) (in /usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.30)
+==3639030==    by 0x49C9EBA: std::basic_ostream<char, std::char_traits<char> >& std::operator<< <std::char_traits<char> >(std::basic_ostream<char, std::char_traits<char> >&, char const*) (in /usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.30)
+==3639030==    by 0x401222E: DiagnosticLogger::logToFile(LogLevel, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&) (DiagnosticLogger.cpp:47)
+==3639030==    by 0x4005DCE: CentralController::initialize() (CentralController.cpp:29)
+==3639030==    by 0x400F501: ConcurrentServer::start() (ConcurrentServer.cpp:89)
+==3639030==    by 0x4012885: main (main_controller.cpp:12)
+==3639030== 
+==3639030== 72,704 bytes in 1 blocks are still reachable in loss record 14 of 14
+==3639030==    at 0x486580F: malloc (vg_replace_malloc.c:447)
+==3639030==    by 0x4937939: ??? (in /usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.30)
+==3639030==    by 0x402347D: call_init.part.0 (dl-init.c:70)
+==3639030==    by 0x4023567: call_init (dl-init.c:33)
+==3639030==    by 0x4023567: _dl_init (dl-init.c:117)
+==3639030==    by 0x403D2C9: ??? (in /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2)
+==3639030== 
+==3639030== LEAK SUMMARY:
+==3639030==    definitely lost: 0 bytes in 0 blocks
+==3639030==    indirectly lost: 0 bytes in 0 blocks
+==3639030==      possibly lost: 0 bytes in 0 blocks
+==3639030==    still reachable: 74,597 bytes in 20 blocks
+==3639030==         suppressed: 0 bytes in 0 blocks
+==3639030== 
+==3639030== For lists of detected and suppressed errors, rerun with: -s
+==3639030== ERROR SUMMARY: 0 errors from 0 contexts (suppressed: 0 from 0)

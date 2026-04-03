@@ -1,0 +1,72 @@
+#include <stdio.h>
+#include <unistd.h>
+#include <string.h>
+#include <sys/syscall.h>
+#include <errno.h>
+
+#define __NR_hello           454
+#define __NR_reverse_string  455
+
+int main(void)
+{
+    char input[256];
+    char output[256];
+
+    if (scanf("%255s", input) != 1)
+        return 1;
+
+    syscall(__NR_hello);
+
+    long ret = syscall(__NR_reverse_string, input, output);
+
+    if (ret < 0) {
+        perror("syscall failed");
+        return 1;
+    }
+
+    write(1, "Reversed: ", 10);
+    write(1, output, strlen(output));
+    write(1, "\n", 1);
+
+    return 0;
+}
+
+#include <linux/kernel.h>
+#include <linux/syscalls.h>
+
+SYSCALL_DEFINE0(hello)
+{
+	printk(KERN_INFO "Hello from custom system call group 3!\n");
+	return 0;
+}
+
+#include <linux/kernel.h>
+#include <linux/syscalls.h>
+#include <linux/uaccess.h>
+
+SYSCALL_DEFINE2(hello, char __user *, input, char __user *, output)
+{
+    char buffer[256];
+    int len = 0;
+
+    // Copy from user space
+    if (copy_from_user(buffer, input, sizeof(buffer)))
+        return -EFAULT;
+
+    // Calculate length
+    while (buffer[len] != '\0')
+        len++;
+
+    // Reverse string
+    for (int i = 0; i < len / 2; i++) {
+        char temp = buffer[i];
+        buffer[i] = buffer[len - i - 1];
+        buffer[len - i - 1] = temp;
+    }
+
+    // Copy back to user space
+    if (copy_to_user(output, buffer, len + 1))
+        return -EFAULT;
+
+    return 0;
+}

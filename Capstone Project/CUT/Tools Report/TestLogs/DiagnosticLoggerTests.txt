@@ -1,0 +1,18 @@
+
+==================================================
+   DIAGNOSTICLOGGER UNIT TESTS
+==================================================
+
+PASS: UT_LOG_01 (Logger creates file)
+PASS: UT_LOG_02 (Entry contains level and message)
+PASS: UT_LOG_03 (All log levels stringified)
+PASS: UT_LOG_04 (Append mode accumulates entries)
+PASS: UT_LOG_05 (Open failure handled without crash)
+
+==================================================
+TEST SUMMARY
+==================================================
+Passed: 5 / 5
+Failed: 0 / 5
+==================================================
+

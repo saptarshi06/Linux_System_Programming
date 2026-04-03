@@ -1,0 +1,26 @@
+
+==================================================
+   CENTRALCONTROLLER UNIT TESTS
+==================================================
+
+PASS: UT_CC_01 (handleRegister valid node)
+PASS: UT_CC_02 (duplicate register rejected)
+PASS: UT_CC_03 (empty nodeId rejected)
+PASS: UT_CC_04 (CHECK registered/authorized)
+PASS: UT_CC_05 (CHECK unknown node)
+PASS: UT_CC_06 (deploy comprehensive success)
+PASS: UT_CC_07 (deploy granular success)
+PASS: UT_CC_08 (deploy unregistered node)
+PASS: UT_CC_09 (granular missing list)
+PASS: UT_CC_10 (retract success then no active policy)
+PASS: UT_CC_11 (status none then comprehensive)
+PASS: UT_CC_12 (session request outcomes)
+PASS: UT_CC_13 (unknown command handled)
+
+==================================================
+TEST SUMMARY
+==================================================
+Passed: 13 / 13
+Failed: 0 / 13
+==================================================
+

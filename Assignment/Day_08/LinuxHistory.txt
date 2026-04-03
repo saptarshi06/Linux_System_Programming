@@ -1,0 +1,10 @@
+Origin of linux
+Linux's history began with Linus Torvalds' 1991 kernel project, merging with
+the GNU OS components to form a complete free OS, embodying a philosophy of 
+open-source collaboration, freedom(run, study, modify, share), transperency, 
+and community-driven innovation.
+
+Principles of GNU/ Linux systems
+GNU/ Linux principles blend the UNIX philosophy (small tools doing one thing 
+well, text-based interaction) with free software ideas (user freedom, source 
+code) and modern OS requirements (stability, security, versatility).

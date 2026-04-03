@@ -1,0 +1,20 @@
+
+==================================================
+   INTEGRATION SUN TESTS
+==================================================
+
+PASS: IT_SUN_01 (full lifecycle)
+PASS: IT_SUN_02 (granular blocks B, allows D)
+PASS: IT_SUN_03 (10 clients registered)
+PASS: IT_SUN_04 (retract then deploy new policy)
+PASS: IT_SUN_05 (session allowed when no policy)
+PASS: IT_SUN_06 (state persists after restart)
+PASS: IT_SUN_07 (repeated operations after reconnect-like flow)
+
+==================================================
+TEST SUMMARY
+==================================================
+Passed: 7 / 7
+Failed: 0 / 7
+==================================================
+

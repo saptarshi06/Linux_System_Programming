@@ -1,0 +1,35 @@
+
+==================================================
+   REGISTRY UNIT TESTS
+==================================================
+
+FAIL: UT_REG_01 (Node N1 registered)
+PASS: UT_REG_02 (Duplicate registration rejected)
+PASS: UT_REG_03 (Empty nodeId rejected)
+PASS: UT_REG_04 (Registered node authorized by default)
+PASS: UT_REG_05 (Unknown node not authorized)
+PASS: UT_REG_06 (Registered node found)
+PASS: UT_REG_07 (Unregistered node not found)
+FAIL: UT_REG_08 (ComprehensivePolicy deployed)
+FAIL: UT_REG_09 (GranularPolicy deployed)
+PASS: UT_REG_10 (Deploy fails for unregistered node)
+PASS: UT_REG_11 (Cannot deploy twice (already active))
+PASS: UT_REG_12 (No policy initially)
+PASS: UT_REG_13 (Policy active after deploy)
+PASS: UT_REG_14 (nullptr for no policy)
+PASS: UT_REG_15 (Valid policy retrieved)
+PASS: UT_REG_16 (Status contains COMPREHENSIVE)
+PASS: UT_REG_17 (Status contains GRANULAR)
+FAIL: UT_REG_18 (Policy retracted successfully)
+PASS: UT_REG_19 (Retract fails for unknown node)
+PASS: UT_REG_20 (Retract fails without active policy)
+FAIL: UT_REG_21 (Node persistence called)
+FAIL: UT_REG_22 (Multiple policies coexist)
+
+==================================================
+TEST SUMMARY
+==================================================
+Passed: 16 / 22
+Failed: 6 / 22
+==================================================
+

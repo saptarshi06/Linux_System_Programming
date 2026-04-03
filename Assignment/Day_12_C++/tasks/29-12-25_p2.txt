@@ -1,0 +1,52 @@
+Q.
+Write a program to find the  n-th number made of prime digits 
+
+Input Format:
+First Line Of Input Contains T Number Of Test Cases
+Second Line Of Input Contains an input Number N.
+
+Output Format:
+Print the Nth number of sequence and it should be only prime.
+
+Constraints:
+1<=T<=100
+1<=N<=10000
+
+Examples :
+Input  : 
+1
+10
+Output :
+ 33
+
+2 3 5 7 22 23 25 27 32 33
+       
+Input  : 
+1
+21
+Output :
+ 222
+
+------------------------------------done
+ Q.
+Given an array A of N positive numbers. The task is to find the position 
+where equilibrium first occurs in the array. Equilibrium position in an array is a position such that the sum of elements before it is equal to the sum of   elements after it.
+
+Input Format:
+The first line contains an integer, denoting the size of the array. 
+The second line contains integers denoting the elements 
+of the array.
+Constraints
+1<= n<=100
+1<=arr<= 1000, where arr is the ith element of the array.
+
+Output Format:
+The output line contains integer denoting an equilibrium
+index (if any) or -1 (if no equilibrium indexes exist).
+
+TESTCASE 1:
+Input:
+7
+[-7, 1, 5, 2, -4, 3, 0]
+Output: 
+3

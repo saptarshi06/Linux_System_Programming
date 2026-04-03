@@ -1,0 +1,23 @@
+
+==================================================
+   CPEE POLICY UNIT TESTS
+==================================================
+
+PASS: UT_POL_01 (All nodeIds denied)
+PASS: UT_POL_02 (PolicyType::COMPREHENSIVE)
+PASS: UT_POL_03 (C not in blocked list)
+PASS: UT_POL_04 (A is in blocked list)
+PASS: UT_POL_05 (Empty list allows all)
+PASS: UT_POL_06 (Storage/retrieval match)
+PASS: UT_POL_07 (PolicyType::GRANULAR)
+PASS: UT_POL_08 (Virtual destructor, no crash)
+PASS: UT_POL_09 (Case-sensitive)
+PASS: UT_POL_10 (1000 entries, correct blocking)
+
+==================================================
+TEST SUMMARY
+==================================================
+Passed: 10 / 10
+Failed: 0 / 10
+==================================================
+

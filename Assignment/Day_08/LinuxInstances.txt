@@ -1,0 +1,3 @@
+Linux's history began with Linus Torvalds' 1991 kernel project, merging with
+Principles of GNU/ Linux systems
+GNU/ Linux principles blend the UNIX philosophy (small tools doing one thing 

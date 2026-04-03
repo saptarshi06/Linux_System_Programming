@@ -1,0 +1,19 @@
+
+==================================================
+   NODEAGENT UNIT TESTS
+==================================================
+
+PASS: UT_NA_01 (connect + register success)
+PASS: UT_NA_02 (connect fails when server absent)
+PASS: UT_NA_03 (CHECK command format)
+PASS: UT_NA_04 (DEPLOY COMPREHENSIVE format)
+PASS: UT_NA_05 (DEPLOY GRANULAR format)
+PASS: UT_NA_06 (SESSION_REQUEST format and reply)
+
+==================================================
+TEST SUMMARY
+==================================================
+Passed: 6 / 6
+Failed: 0 / 6
+==================================================
+

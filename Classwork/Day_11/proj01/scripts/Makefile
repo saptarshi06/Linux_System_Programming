@@ -1,0 +1,6 @@
+OFLAGS = -O
+IFLAGS = -I
+LFLAGS = 
+
+BIN = ./BIN
+OBJ = ./

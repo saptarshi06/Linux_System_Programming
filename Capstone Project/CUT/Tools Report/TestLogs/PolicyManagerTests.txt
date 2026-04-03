@@ -1,0 +1,24 @@
+
+==================================================
+   POLICYMANAGER UNIT TESTS
+==================================================
+
+FAIL: UT_PM_01 (Comprehensive deployed)
+PASS: UT_PM_02 (Deploy fails without registration)
+FAIL: UT_PM_03 (Deploy succeeds for authorized node)
+PASS: UT_PM_04 (Cannot deploy twice)
+FAIL: UT_PM_05 (Granular with values deployed)
+FAIL: UT_PM_06 (Granular with empty blocked list deployed)
+FAIL: UT_PM_07 (Policy retracted successfully)
+PASS: UT_PM_08 (Retract fails without policy)
+PASS: UT_PM_09 (Retract fails for unknown node)
+PASS: UT_PM_10 (Granular policy created correctly)
+PASS: UT_PM_11 (Comprehensive policy created correctly)
+
+==================================================
+TEST SUMMARY
+==================================================
+Passed: 6 / 11
+Failed: 5 / 11
+==================================================
+

@@ -1,0 +1,20 @@
+
+==================================================
+   ENFORCEMENTENGINE UNIT TESTS
+==================================================
+
+PASS: UT_ENE_01 (No policy -> session allowed)
+PASS: UT_ENE_02 (Unknown target rejected)
+PASS: UT_ENE_03 (Unknown requester rejected)
+PASS: UT_ENE_04 (Comprehensive blocks all)
+PASS: UT_ENE_05 (Granular allows non-blocked requester)
+PASS: UT_ENE_06 (Granular blocks listed requester)
+PASS: UT_ENE_07 (Engine does not modify registry state)
+
+==================================================
+TEST SUMMARY
+==================================================
+Passed: 7 / 7
+Failed: 0 / 7
+==================================================
+

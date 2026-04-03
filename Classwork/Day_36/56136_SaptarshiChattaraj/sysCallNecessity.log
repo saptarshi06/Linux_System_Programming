@@ -1,0 +1,3 @@
+System calls are required for file and process operations because direct access to hardware resources is restricted by Kernel
+space. System calls acts as a controlled gateway between user space and kernel space, allowing to request services from user
+space.

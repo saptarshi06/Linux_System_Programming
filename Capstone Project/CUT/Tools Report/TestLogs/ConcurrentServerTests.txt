@@ -1,0 +1,16 @@
+
+==================================================
+   CONCURRENTSERVER UNIT TESTS
+==================================================
+
+PASS: UT_EP_01 (Server accepts client and handles REGISTER)
+PASS: UT_EP_02 (Multiple requests processed correctly)
+PASS: UT_EP_03 (Unknown command handled)
+
+==================================================
+TEST SUMMARY
+==================================================
+Passed: 3 / 3
+Failed: 0 / 3
+==================================================
+

@@ -1,0 +1,167 @@
+[2026-02-12 14:04:05][INFO] CentralController initialized successfully.
+[2026-02-12 14:04:05][INFO] ============================================
+[2026-02-12 14:04:05][INFO]  CPEE Controller Server running 
+[2026-02-12 14:04:05][INFO]  Port: 9090
+[2026-02-12 14:04:05][INFO] ============================================
+[2026-02-12 14:04:18][INFO] New client connected fd=5
+[2026-02-12 14:04:28][INFO] New client connected fd=6
+[2026-02-12 14:04:48][INFO] Node registered: 102
+[2026-02-12 14:05:20][INFO] SESSION Allowed from 101 to 102
+[2026-02-12 14:05:37][INFO] Policy deployed COMPREHENSIVE by 102
+[2026-02-12 14:05:43][WARNING] SESSION Rejected from 101 to 102 reason=by COMPREHENSIVE policy
+[2026-02-12 14:29:57][INFO] Client disconnected fd=6
+[2026-02-12 14:29:59][INFO] Client disconnected fd=5
+[2026-02-12 14:30:32][INFO] CentralController initialized successfully.
+[2026-02-12 14:30:32][INFO] ============================================
+[2026-02-12 14:30:32][INFO]  CPEE Controller Server running 
+[2026-02-12 14:30:32][INFO]  Port: 9090
+[2026-02-12 14:30:32][INFO] ============================================
+[2026-02-12 14:30:36][INFO] New client connected fd=5
+[2026-02-12 14:30:39][INFO] New client connected fd=6
+[2026-02-12 14:31:09][INFO] Policy retracted by 102
+[2026-02-12 14:31:20][INFO] Policy deployed GRANULAR by 102 blocked=101
+[2026-02-12 14:31:27][INFO] SESSION Allowed from 102 to 101
+[2026-02-12 14:31:43][INFO] Client disconnected fd=5
+[2026-02-12 15:47:43][INFO] CentralController initialized successfully.
+[2026-02-12 15:47:43][INFO] ============================================
+[2026-02-12 15:47:43][INFO]  CPEE Controller Server running 
+[2026-02-12 15:47:43][INFO]  Port: 9090
+[2026-02-12 15:47:43][INFO] ============================================
+[2026-02-12 15:47:46][INFO] New client connected fd=5
+[2026-02-12 15:48:14][INFO] New client connected fd=6
+[2026-02-12 15:48:23][INFO] New client connected fd=7
+[2026-02-12 15:48:43][INFO] Node registered: 103
+[2026-02-12 15:49:05][WARNING] SESSION Rejected from 101 to 102 reason=by GRANULAR policy
+[2026-02-12 15:49:25][INFO] SESSION Allowed from 103 to 102
+[2026-02-12 15:51:04][INFO] Client disconnected fd=5
+[2026-02-12 15:51:09][INFO] Client disconnected fd=6
+[2026-02-12 15:51:11][INFO] Client disconnected fd=7
+[2026-02-12 15:51:23][INFO] New client connected fd=5
+[2026-02-12 15:51:34][INFO] New client connected fd=6
+[2026-02-12 15:51:41][INFO] New client connected fd=7
+[2026-02-12 15:52:01][WARNING] SESSION Rejected from 101 to 102 reason=by GRANULAR policy
+[2026-02-12 15:52:27][INFO] Policy retracted by 102
+[2026-02-12 15:52:45][WARNING] SESSION Rejected: Self connection 102
+[2026-02-12 15:52:59][INFO] SESSION Allowed from 102 to 101
+[2026-02-12 15:53:16][INFO] Policy deployed GRANULAR by 102 blocked=102
+[2026-02-12 15:53:37][INFO] Policy retracted by 102
+[2026-02-12 15:53:50][INFO] Policy deployed GRANULAR by 102 blocked=101,101
+[2026-02-12 16:39:52][INFO] CentralController initialized successfully.
+[2026-02-12 16:40:26][INFO] CentralController initialized successfully.
+[2026-02-12 16:40:26][INFO] ============================================
+[2026-02-12 16:40:26][INFO]  CPEE Controller Server running 
+[2026-02-12 16:40:26][INFO]  Port: 9090
+[2026-02-12 16:40:26][INFO] ============================================
+[2026-02-12 16:40:31][INFO] New client connected fd=5
+[2026-02-12 16:40:38][WARNING] SESSION Rejected from 101 to 102 reason=by GRANULAR policy
+[2026-02-12 20:38:49][INFO] CentralController initialized successfully.
+[2026-02-12 20:38:49][INFO] ============================================
+[2026-02-12 20:38:49][INFO]  CPEE Controller Server running 
+[2026-02-12 20:38:49][INFO]  Port: 9090
+[2026-02-12 20:38:49][INFO] ============================================
+[2026-02-12 20:39:00][INFO] New client connected fd=5
+[2026-02-12 20:39:12][INFO] New client connected fd=6
+[2026-02-12 20:40:02][INFO] Policy deployed GRANULAR by 101 blocked=102
+[2026-02-12 20:44:23][INFO] Client disconnected fd=5
+[2026-02-12 20:44:33][INFO] CentralController initialized successfully.
+[2026-02-12 20:44:33][INFO] ============================================
+[2026-02-12 20:44:33][INFO]  CPEE Controller Server running 
+[2026-02-12 20:44:33][INFO]  Port: 9090
+[2026-02-12 20:44:33][INFO] ============================================
+[2026-02-12 20:44:56][INFO] CentralController initialized successfully.
+[2026-02-12 20:45:14][INFO] CentralController initialized successfully.
+[2026-02-12 20:45:14][INFO] ============================================
+[2026-02-12 20:45:14][INFO]  CPEE Controller Server running 
+[2026-02-12 20:45:14][INFO]  Port: 9090
+[2026-02-12 20:45:14][INFO] ============================================
+[2026-02-12 20:45:25][INFO] New client connected fd=5
+[2026-02-12 20:45:28][INFO] New client connected fd=6
+[2026-02-12 20:45:37][INFO] Policy retracted by 101
+[2026-02-12 20:45:45][INFO] Policy deployed GRANULAR by 101 blocked=102
+[2026-02-12 20:46:22][WARNING] SESSION Rejected from 102 to 101 reason=by GRANULAR policy
+[2026-02-12 20:46:34][INFO] Policy retracted by 102
+[2026-02-12 20:46:37][INFO] Policy deployed COMPREHENSIVE by 102
+[2026-02-12 20:46:39][WARNING] SESSION Rejected from 102 to 101 reason=by GRANULAR policy
+[2026-02-12 20:46:47][WARNING] SESSION Rejected: Self connection 101
+[2026-02-12 20:46:58][WARNING] SESSION Rejected from 101 to 102 reason=by COMPREHENSIVE policy
+[2026-02-12 20:48:59][INFO] Policy retracted by 101
+[2026-02-12 20:49:16][INFO] Policy deployed GRANULAR by 101 blocked=102,102
+[2026-02-12 20:49:43][INFO] Policy retracted by 101
+[2026-02-12 20:49:51][INFO] Policy deployed GRANULAR by 101 blocked=102,
+[2026-02-12 20:50:06][INFO] Policy retracted by 101
+[2026-02-12 20:50:13][INFO] Policy deployed GRANULAR by 101 blocked=102,
+[2026-02-12 20:50:23][INFO] Policy retracted by 101
+[2026-02-12 20:50:32][INFO] Policy deployed GRANULAR by 101 blocked=102,
+[2026-02-12 20:50:43][INFO] New client connected fd=7
+[2026-02-12 20:51:26][WARNING] SESSION Rejected: Self connection 101
+[2026-02-13 01:19:58][INFO] CentralController initialized successfully.
+[2026-02-13 01:20:39][INFO] CentralController initialized successfully.
+[2026-02-13 01:25:53][INFO] CentralController initialized successfully.
+[2026-02-13 01:26:42][INFO] CentralController initialized successfully.
+[2026-02-13 01:27:23][INFO] CentralController initialized successfully.
+[2026-02-13 01:30:03][INFO] CentralController initialized successfully.
+[2026-02-13 01:30:03][INFO] ============================================
+[2026-02-13 01:30:03][INFO]  CPEE Controller Server running 
+[2026-02-13 01:30:03][INFO]  Port: 9090
+[2026-02-13 01:30:03][INFO] ============================================
+[2026-02-13 01:32:06][INFO] CentralController initialized successfully.
+[2026-02-13 01:32:06][INFO] ============================================
+[2026-02-13 01:32:06][INFO]  CPEE Controller Server running 
+[2026-02-13 01:32:06][INFO]  Port: 9090
+[2026-02-13 01:32:06][INFO] ============================================
+[2026-02-13 01:32:37][INFO] New client connected fd=5
+[2026-02-13 01:32:48][WARNING] SESSION Rejected: Self connection 101
+[2026-02-13 01:33:02][INFO] New client connected fd=6
+[2026-02-13 01:33:10][WARNING] SESSION Rejected from 102 to 101 reason=by GRANULAR policy
+[2026-02-13 01:33:38][INFO] Policy retracted by 102
+[2026-02-13 01:33:45][WARNING] SESSION Rejected from 102 to 101 reason=by GRANULAR policy
+[2026-02-13 01:33:51][INFO] Policy retracted by 101
+[2026-02-13 01:34:13][INFO] SESSION Allowed from 101 to 102
+[2026-02-13 01:35:02][INFO] Client disconnected fd=5
+[2026-02-13 01:35:09][INFO] Client disconnected fd=6
+[2026-02-13 01:36:59][INFO] CentralController initialized successfully.
+[2026-02-13 01:36:59][INFO] ============================================
+[2026-02-13 01:36:59][INFO]  CPEE Controller Server running 
+[2026-02-13 01:36:59][INFO]  Port: 9090
+[2026-02-13 01:36:59][INFO] ============================================
+[2026-02-13 01:37:21][INFO] New client connected fd=5
+[2026-02-13 01:37:24][INFO] New client connected fd=6
+[2026-02-13 01:37:33][INFO] Policy deployed COMPREHENSIVE by 102
+[2026-02-13 01:37:45][WARNING] SESSION Rejected from 101 to 102 reason=by COMPREHENSIVE policy
+[2026-02-13 01:38:01][INFO] Policy retracted by 102
+[2026-02-13 01:39:04][INFO] Policy deployed GRANULAR by 102 blocked=104
+[2026-02-13 01:39:10][INFO] SESSION Allowed from 102 to 101
+[2026-02-13 01:39:15][INFO] Client disconnected fd=6
+[2026-02-13 01:39:21][INFO] Client disconnected fd=5
+[2026-02-13 10:24:38][INFO] CentralController initialized successfully.
+[2026-02-13 10:24:38][INFO] ============================================
+[2026-02-13 10:24:38][INFO]  CPEE Controller Server running 
+[2026-02-13 10:24:38][INFO]  Port: 9090
+[2026-02-13 10:24:38][INFO] ============================================
+[2026-02-13 10:25:38][INFO] CentralController initialized successfully.
+[2026-02-13 10:25:38][INFO] ============================================
+[2026-02-13 10:25:38][INFO]  CPEE Controller Server running 
+[2026-02-13 10:25:38][INFO]  Port: 9090
+[2026-02-13 10:25:38][INFO] ============================================
+[2026-02-13 10:25:47][INFO] New client connected fd=5
+[2026-02-13 10:25:54][INFO] New client connected fd=6
+[2026-02-13 10:26:00][INFO] New client connected fd=7
+[2026-02-13 10:35:03][INFO] Client disconnected fd=7
+[2026-02-13 10:35:07][INFO] New client connected fd=7
+[2026-02-13 10:35:29][WARNING] SESSION Rejected from 104 to 102 reason=by GRANULAR policy
+[2026-02-13 10:35:38][INFO] SESSION Allowed from 102 to 104
+[2026-02-13 10:47:16][INFO] Client disconnected fd=6
+[2026-02-13 10:47:21][INFO] Client disconnected fd=5
+[2026-02-13 11:45:54][INFO] CentralController initialized successfully.
+[2026-02-13 11:45:54][INFO] ============================================
+[2026-02-13 11:45:54][INFO]  CPEE Controller Server running 
+[2026-02-13 11:45:54][INFO]  Port: 9090
+[2026-02-13 11:45:54][INFO] ============================================
+[2026-02-13 11:46:03][INFO] New client connected fd=5
+[2026-02-13 11:46:16][INFO] SESSION Allowed from 101 to 104
+[2026-02-13 11:46:42][INFO] New client connected fd=6
+[2026-02-13 11:47:25][INFO] SESSION Allowed from 102 to 101
+[2026-02-13 11:47:37][INFO] New client connected fd=7
+[2026-02-13 11:48:59][INFO] Client disconnected fd=5
+[2026-02-13 11:49:45][INFO] Client disconnected fd=7
+[2026-02-13 11:49:50][INFO] Client disconnected fd=6

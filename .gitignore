@@ -1,0 +1,17 @@
+# Default gcc output
+a.out
+*.exe
+
+#object files
+*.o
+
+# General C/C++ compilation files
+*.out
+*.elf
+*.bin
+
+*.tar
+*.tar.gz
+*.iso
+*.img
+*.bin

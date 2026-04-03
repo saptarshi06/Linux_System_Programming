@@ -1,0 +1,39 @@
+Q. Check whether a given number can be expressed as the sum of two prime number
+
+i/p
+Enter a positive integer: 34
+Output
+34 = 3 + 31
+34 = 5 + 29
+34 = 11 + 23
+34 = 17 + 17
+NoofWays = 4
+
+i/p 
+Enter a positive integer: 1
+Output
+NoofWays: 0
+
+-----------------------------------done---------------------------------------
+Q. C Program to Reverse every Word of given String
+
+i/p
+this is C Class
+o/p
+siht si C ssalC
+
+-----------------------------------done---------------------------------------
+Q. C Program to Replace Lowercase Characters by Uppercase & Vice-Versa
+
+
+Q. C Program to Remove given Word from a String
+
+-----------------------------------done---------------------------------------
+Q. C Program to Remove all Characters in Second String which are present in First String
+i/p
+S1 = Bhima S2 = shankar
+o/p
+snkr
+
+Q. C Program to Find the Frequency of Characters in the given String
+

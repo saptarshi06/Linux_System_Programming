@@ -1,0 +1,59 @@
+Breakpoint 1 at 0x11f5: file ./src/sampleBugCode.cpp, line 5.
+Breakpoint 2 at 0x122e: file ./src/sampleBugCode.cpp, line 10.
+Num     Type           Disp Enb Address            What
+1       breakpoint     keep y   0x00000000000011f5 in main() at ./src/sampleBugCode.cpp:5
+2       breakpoint     keep y   0x000000000000122e in main() at ./src/sampleBugCode.cpp:10
+Num     Type           Disp Enb Address            What
+2       breakpoint     keep y   0x000000000000122e in main() at ./src/sampleBugCode.cpp:10
+The program is not being run.
+Starting program: /home/student/25SUB4508_56136/Assignment/Day_28/bin/sampleBugCode 
+[Thread debugging using libthread_db enabled]
+Using host libthread_db library "/lib/x86_64-linux-gnu/libthread_db.so.1".
+
+Breakpoint 2, main () at ./src/sampleBugCode.cpp:10
+10	    for (int i = 0; i < 4; i++)
+Continuing.
+[Inferior 1 (process 732329) exited normally]
+The program is not being run.
+Starting program: /home/student/25SUB4508_56136/Assignment/Day_28/bin/sampleBugCode 
+[Thread debugging using libthread_db enabled]
+Using host libthread_db library "/lib/x86_64-linux-gnu/libthread_db.so.1".
+
+Breakpoint 2, main () at ./src/sampleBugCode.cpp:10
+10	    for (int i = 0; i < 4; i++)
+12	        sum += arr[i];
+10	    for (int i = 0; i < 4; i++)
+12	        sum += arr[i];
+10	    for (int i = 0; i < 4; i++)
+12	        sum += arr[i];
+10	    for (int i = 0; i < 4; i++)
+12	        sum += arr[i];
+10	    for (int i = 0; i < 4; i++)
+15	    cout << "Sum = " << sum << endl;   // Expected: 15, Actual: 10
+$1 = 10
+$2 = 5
+No symbol "i" in current context.
+Starting program: /home/student/25SUB4508_56136/Assignment/Day_28/bin/sampleBugCode 
+[Thread debugging using libthread_db enabled]
+Using host libthread_db library "/lib/x86_64-linux-gnu/libthread_db.so.1".
+
+Breakpoint 2, main () at ./src/sampleBugCode.cpp:10
+10	    for (int i = 0; i < 4; i++)
+12	        sum += arr[i];
+10	    for (int i = 0; i < 4; i++)
+12	        sum += arr[i];
+10	    for (int i = 0; i < 4; i++)
+12	        sum += arr[i];
+10	    for (int i = 0; i < 4; i++)
+12	        sum += arr[i];
+10	    for (int i = 0; i < 4; i++)
+15	    cout << "Sum = " << sum << endl;   // Expected: 15, Actual: 10
+$3 = 10
+16	    return 0;
+17	}
+__libc_start_call_main (main=main@entry=0x5555555551e9 <main()>, argc=argc@entry=1, argv=argv@entry=0x7fffffffe088) at ../sysdeps/nptl/libc_start_call_main.h:74
+74	../sysdeps/nptl/libc_start_call_main.h: No such file or directory.
+Not confirmed.
+Warning: 'set logging off', an alias for the command 'set logging enabled', is deprecated.
+Use 'set logging enabled off'.
+

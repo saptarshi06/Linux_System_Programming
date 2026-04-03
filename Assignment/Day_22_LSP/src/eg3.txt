@@ -1,0 +1,5 @@
+This is a sample text file.
+We are counting lines.
+There was no need for this line.
+Hi
+Hello ..

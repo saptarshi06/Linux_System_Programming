@@ -1,0 +1,129 @@
+
+Problem Statement
+Vehicle Service Management System Using Singly Linked List
+
+1. Introduction
+In an automotive service center, multiple vehicles arrive for servicing throughout the day. 
+Each vehicle must be serviced in an appropriate order depending on the nature of the service request. 
+
+Some vehicles require emergency servicing and must be handled with higher priority, while 
+others follow regular servicing procedures.
+
+Since the number of vehicles arriving at the service center is not fixed and can vary 
+dynamically, a static data structure such as an array is not suitable. To handle this 
+requirement efficiently, a Singly Linked List is used to store and manage vehicle service 
+records dynamically in memory.
+
+This problem aims to help freshers understand how linked lists are applied in real-world 
+automotive systems for managing queues, priorities, and dynamic data.
+
+2. Data Structure Description
+Each vehicle service request is represented by a node in a singly linked list.
+Each node contains:
+A unique vehicle identification number
+A pointer to the next vehicle in the service queue
+Structure definition:
+struct node {
+    int vehicleId;
+    struct node *next;
+};
+
+
+3. System Requirements
+The Vehicle Service Management System must support the following operations using functions 
+and pointers.
+
+4. Functional Requirements
+4.1 Add Vehicle for Emergency Service
+Emergency vehicles must be serviced before regular vehicles.
+When an emergency vehicle arrives, it should be added at the beginning of the linked list.
+This operation simulates high-priority task handling commonly found in automotive embedded systems.
+Expected behavior:
+The new vehicle becomes the first node in the list.
+Existing vehicles are shifted forward in the queue.
+
+4.2 Add Vehicle for Regular Service
+Regular service vehicles are added to the end of the service queue.
+Expected behavior:
+The new vehicle is appended at the end of the linked list.
+The service order of existing vehicles remains unchanged.
+
+4.3 Add Vehicle After a Specific Vehicle ID
+In certain situations, a vehicle may need to be scheduled immediately after another specific 
+vehicle. This can happen when a customer registers multiple vehicles together or when service 
+dependencies exist.
+Expected behavior:
+Search for the given vehicle ID.
+Insert the new vehicle node immediately after the matched vehicle.
+If the specified vehicle ID does not exist, display an appropriate message.
+
+4.4 Remove Vehicle After Service Completion
+Once a vehicle has completed its service, its record should be removed from the service queue.
+Expected behavior:
+Delete the node corresponding to the given vehicle ID.
+Free the allocated memory.
+Adjust the links so the list remains continuous.
+
+4.5 Search for a Vehicle in the Service Queue
+The system should allow searching for a vehicle using its vehicle ID.
+Expected behavior:
+Traverse the linked list from the beginning.
+If the vehicle is found, display its position in the service queue.
+If the vehicle is not found, display an appropriate message.
+
+4.6 Display Current Service Queue
+The system should display all vehicles currently waiting for service in the order they will be serviced.
+Expected behavior:
+Print all vehicle IDs from the beginning of the list to the end.
+Indicate the end of the queue clearly.
+
+5. Sample Execution Scenario
+Consider the following sequence of operations:
+Add emergency vehicle with ID 101
+Add regular vehicle with ID 205
+Add regular vehicle with ID 309
+Add a vehicle with ID 250 after vehicle ID 205
+Remove vehicle with ID 101
+Search for vehicle with ID 309
+Final service queue:
+205 -> 250 -> 309 -> NULL
+
+Search result:
+Vehicle 309 found at position 3
+
+
+6. Learning Objectives
+After completing this problem, trainees will be able to:
+Understand dynamic memory allocation using malloc and free
+Implement and traverse singly linked lists
+Handle insertion and deletion operations using pointers
+Apply linked lists to a real-world automotive scenario
+Write modular and reusable C functions
+Develop confidence in pointer-based programming
+
+7. Automotive System Relevance
+Linked lists are commonly used in automotive software for:
+Managing task queues inside Electronic Control Units (ECUs)
+Handling diagnostic service requests
+Scheduling sensor data processing
+Managing CAN or LIN message queues
+Prioritizing real-time operations
+This problem closely represents how dynamic queues are handled internally in automotive embedded systems.
+
+8. Constraints and Assumptions
+Vehicle IDs are integers and assumed to be unique.
+The system runs in a single-threaded environment.
+Input validation is minimal and can be enhanced as an extension.
+Memory availability is assumed to be sufficient.
+
+9. Optional Enhancements
+Trainees may further improve the system by implementing:
+Prevention of duplicate vehicle IDs
+Counting total vehicles in the service queue
+Clearing the entire service queue
+Adding priority flags to distinguish emergency and regular vehicles
+
+10. Conclusion
+This problem provides a practical and domain-relevant approach for understanding singly 
+linked lists in C. By mapping linked list operations to an automotive service management 
+scenario, freshers gain both programming skills and insight into how similar data structures are used in real automotive software systems.
